@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="RIN-এর কার্যপদ্ধতি — কীভাবে তরুণদের সম্ভাবনাময় ধারণা গবেষণা ও উদ্ভাবনের পথে এগিয়ে যেতে পারে।">
+
+  <title>আমাদের কার্যপদ্ধতি | RIN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #08172b;
+      --blue: #2878e5;
+      --cyan: #63d5e8;
+      --light: #f4f8fc;
+      --text: #25364b;
+      --muted: #68798e;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    nav {
+      background: var(--navy);
+      padding: 18px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--white);
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      color: #d8e5f5;
+      font-size: 15px;
+    }
+
+    .nav-links a {
+      transition: color .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    /* Hero */
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, #174a78 0, transparent 35%),
+        linear-gradient(120deg, #08172b, #102c4b);
+      color: var(--white);
+      padding: 105px 0 100px;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.35;
+      max-width: 800px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      color: #c7d7e9;
+      max-width: 720px;
+      font-size: 18px;
+    }
+
+    /* General sections */
+
+    section {
+      padding: 82px 0;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(27px, 4vw, 38px);
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    /* Introduction */
+
+    .introduction {
+      background: var(--white);
+    }
+
+    .intro-content {
+      max-width: 850px;
+    }
+
+    .intro-content p {
+      font-size: 18px;
+      margin-bottom: 18px;
+    }
+
+    /* Process */
+
+    .process {
+      background: var(--light);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .process-card {
+      background: var(--white);
+      padding: 30px;
+      border: 1px solid #e3ebf4;
+      border-radius: 16px;
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .process-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(8, 23, 43, .08);
+    }
+
+    .step-number {
+      font-family: 'Manrope', sans-serif;
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .process-card h3 {
+      color: var(--navy);
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .process-card p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* Collaboration */
+
+    .collaboration {
+      background: var(--white);
+    }
+
+    .collab-content {
+      background: var(--light);
+      border-radius: 18px;
+      padding: 42px;
+    }
+
+    .collab-content p {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 850px;
+    }
+
+    .collab-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .collab-item {
+      background: var(--white);
+      padding: 20px;
+      border-radius: 12px;
+      border-left: 3px solid var(--cyan);
+    }
+
+    .collab-item h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin-bottom: 5px;
+    }
+
+    .collab-item p {
+      font-size: 15px;
+    }
+
+    /* Important note */
+
+    .responsibility {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .responsibility h2 {
+      color: var(--white);
+    }
+
+    .responsibility p {
+      color: #c7d7e9;
+      font-size: 17px;
+      max-width: 850px;
+    }
+
+    .note {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 8px 18px;
+      border: 1px solid var(--cyan);
+      border-radius: 30px;
+      color: var(--cyan);
+      font-size: 14px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #050f1e;
+      color: #aebed0;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    footer strong {
+      color: var(--white);
+      font-family: 'Manrope', sans-serif;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 800px) {
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        gap: 12px 18px;
+      }
+
+      .process-grid,
+      .collab-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .collab-content {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-inner">
+
+      <a href="index.html" class="brand">RIN<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="index.html">হোম</a>
+        <a href="about.html">RIN সম্পর্কে</a>
+        <a href="approach.html" class="active">আমাদের কার্যপদ্ধতি</a>
+        <a href="index.html#ecosystem">আমাদের সংযোগব্যবস্থা</a>
+        <a href="index.html#initiatives">উদ্যোগ</a>
+        <a href="index.html#involve">যুক্ত হোন</a>
+        <a href="index.html#contact">যোগাযোগ</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+
+      <div class="eyebrow">Our Approach</div>
+
+      <h1>
+        একটি ধারণা থেকে<br>
+        <span>বাস্তব সম্ভাবনার পথে।</span>
+      </h1>
+
+      <p>
+        গবেষণা ও উদ্ভাবনের যাত্রা শুরু হয় একটি প্রশ্ন,
+        একটি সমস্যা কিংবা একটি নতুন চিন্তা থেকে।
+        RIN সেই যাত্রাকে এগিয়ে নেওয়ার জন্য
+        একটি সহযোগিতামূলক কার্যপদ্ধতি গড়ে তুলতে চায়।
+      </p>
+
+    </div>
+  </header>
+
+  <!-- Introduction -->
+  <section class="introduction">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Our Philosophy</div>
+        <h2>আমাদের কার্যপদ্ধতি</h2>
+      </div>
+
+      <div class="intro-content">
+        <p>
+          RIN বিশ্বাস করে, একটি ভালো ধারণাকে বাস্তব
+          সমাধানে রূপ দিতে শুধু সৃজনশীলতা যথেষ্ট নয়।
+          প্রয়োজন অনুসন্ধান, জ্ঞান, দিকনির্দেশনা,
+          গবেষণা এবং সম্মিলিত প্রচেষ্টা।
+        </p>
+
+        <p>
+          তাই RIN এমন একটি প্রক্রিয়া গড়ে তুলতে চায়,
+          যেখানে তরুণদের ধারণা গুরুত্বের সঙ্গে বিবেচিত হবে
+          এবং উপযুক্ত সহযোগিতার মাধ্যমে সেগুলোকে
+          গবেষণা ও উদ্ভাবনের দিকে এগিয়ে নেওয়ার সুযোগ তৈরি হবে।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">The Process</div>
+        <h2>আমাদের প্রস্তাবিত কার্যপ্রক্রিয়া</h2>
+        <p>
+          একটি ধারণাকে গবেষণা ও সম্ভাব্য বাস্তব প্রয়োগের
+          দিকে এগিয়ে নিতে RIN যে ধাপগুলো অনুসরণ করতে চায়।
+        </p>
+      </div>
+
+      <div class="process-grid">
+
+        <div class="process-card">
+          <div class="step-number">STEP 01</div>
+          <h3>ধারণা ও সমস্যা শনাক্তকরণ</h3>
+          <p>
+            তরুণদের নতুন চিন্তা, স্থানীয় সমস্যা এবং
+            সম্ভাবনাময় ধারণাগুলো খুঁজে বের করা।
+            প্রতিটি ভালো উদ্যোগের শুরু হতে পারে
+            একটি গুরুত্বপূর্ণ প্রশ্ন থেকে।
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="step-number">STEP 02</div>
+          <h3>পর্যালোচনা ও দিকনির্দেশনা</h3>
+          <p>
+            ধারণার প্রাসঙ্গিকতা, সম্ভাবনা ও প্রয়োজনীয়তা
+            বিবেচনা করা এবং উপযুক্ত ক্ষেত্রে অভিজ্ঞ
+            ব্যক্তি ও বিশেষজ্ঞদের দিকনির্দেশনার
+            সঙ্গে যুক্ত করার চেষ্টা করা।
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="step-number">STEP 03</div>
+          <h3>গবেষণা ও উন্নয়ন</h3>
+          <p>
+            প্রয়োজনীয় তথ্য সংগ্রহ, অনুসন্ধান,
+            পরীক্ষা-নিরীক্ষা এবং সহযোগিতার মাধ্যমে
+            ধারণাটিকে আরও সুসংগঠিত ও কার্যকর
+            করার দিকে এগিয়ে নেওয়া।
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="step-number">STEP 04</div>
+          <h3>বাস্তব প্রয়োগ ও উদ্ভাবন</h3>
+          <p>
+            গবেষণার ফলাফল ও সম্ভাবনাকে বিবেচনা করে
+            কার্যকর সমাধান, পরীক্ষামূলক উদ্যোগ
+            কিংবা বাস্তবমুখী উদ্ভাবনের দিকে
+            এগিয়ে যাওয়ার সুযোগ তৈরি করা।
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Collaboration -->
+  <section class="collaboration">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Working Together</div>
+        <h2>সহযোগিতাই আমাদের শক্তি</h2>
+      </div>
+
+      <div class="collab-content">
+
+        <p>
+          গবেষণা ও উদ্ভাবন একক প্রচেষ্টার মধ্যে সীমাবদ্ধ নয়।
+          বিভিন্ন মানুষের জ্ঞান, অভিজ্ঞতা ও সক্ষমতার
+          সমন্বয় একটি ধারণাকে আরও সমৃদ্ধ করতে পারে।
+          RIN এমন একটি সংযোগব্যবস্থা গড়ে তুলতে চায়,
+          যেখানে বিভিন্ন অংশীজন একসঙ্গে কাজ করার
+          সুযোগ পাবেন।
+        </p>
+
+        <div class="collab-list">
+
+          <div class="collab-item">
+            <h3>শিক্ষার্থী ও তরুণ উদ্ভাবক</h3>
+            <p>
+              নতুন ধারণা, অনুসন্ধানী চিন্তা এবং
+              গবেষণার আগ্রহ নিয়ে এগিয়ে আসা তরুণরা।
+            </p>
+          </div>
+
+          <div class="collab-item">
+            <h3>মেন্টর ও বিশেষজ্ঞ</h3>
+            <p>
+              অভিজ্ঞতা, জ্ঞান ও দিকনির্দেশনার
+              মাধ্যমে তরুণদের সহযোগিতা করতে আগ্রহী ব্যক্তিরা।
+            </p>
+          </div>
+
+          <div class="collab-item">
+            <h3>শিক্ষাপ্রতিষ্ঠান ও গবেষণাগার</h3>
+            <p>
+              শেখা, গবেষণা, পরীক্ষা-নিরীক্ষা
+              এবং জ্ঞানচর্চার সম্ভাব্য পরিবেশ।
+            </p>
+          </div>
+
+          <div class="collab-item">
+            <h3>সহযোগী প্রতিষ্ঠান ও অংশীজন</h3>
+            <p>
+              জ্ঞান, সুযোগ, প্রযুক্তি ও প্রয়োজনীয়
+              সহায়তার মাধ্যমে যুক্ত হতে আগ্রহী প্রতিষ্ঠান।
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Responsibility -->
+  <section class="responsibility">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">A Responsible Approach</div>
+        <h2>বাস্তবতা, দায়িত্ব ও স্বচ্ছতা</h2>
+      </div>
+
+      <p>
+        RIN-এর এই কার্যপদ্ধতি একটি প্রস্তাবিত কাঠামো।
+        প্রতিটি ধাপ বাস্তবায়নের জন্য প্রয়োজনীয়
+        সাংগঠনিক সক্ষমতা, বিশেষজ্ঞ সহযোগিতা,
+        অবকাঠামো এবং অংশীদারত্ব ধীরে ধীরে গড়ে তোলা হবে।
+        আমরা বাস্তবসম্মত পরিকল্পনা, দায়িত্বশীল গবেষণা
+        এবং কাজের স্বচ্ছতাকে গুরুত্ব দিতে চাই।
+      </p>
+
+      <div class="note">
+        প্রস্তাবিত কার্যপদ্ধতি — উন্নয়নাধীন
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <strong>RIN — Research & Innovation Network</strong>
+      <p>তরুণ চিন্তার শক্তিতে, নতুন সম্ভাবনার পথে।</p>
+      <p>© <span id="year"></span> RIN. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
