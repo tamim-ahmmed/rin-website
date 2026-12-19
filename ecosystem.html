@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RIN-এর পরিকল্পিত গবেষণা ও উদ্ভাবন সংযোগব্যবস্থা সম্পর্কে জানুন।">
+
+  <title>আমাদের সংযোগব্যবস্থা | RIN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #08172b;
+      --blue: #2878e5;
+      --cyan: #63d5e8;
+      --light: #f4f8fc;
+      --text: #25364b;
+      --muted: #68798e;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    nav {
+      background: var(--navy);
+      padding: 18px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--white);
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      color: #d8e5f5;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    /* Hero */
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, #174a78 0, transparent 35%),
+        linear-gradient(120deg, #08172b, #102c4b);
+      color: var(--white);
+      padding: 105px 0 100px;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.35;
+      max-width: 800px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      color: #c7d7e9;
+      max-width: 720px;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 82px 0;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(27px, 4vw, 38px);
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    /* Introduction */
+
+    .intro {
+      background: var(--white);
+    }
+
+    .intro-content {
+      max-width: 850px;
+      font-size: 18px;
+    }
+
+    .intro-content p {
+      margin-bottom: 18px;
+    }
+
+    /* Ecosystem participants */
+
+    .participants {
+      background: var(--light);
+    }
+
+    .participant-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .participant-card {
+      background: var(--white);
+      padding: 32px;
+      border: 1px solid #e3ebf4;
+      border-radius: 16px;
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .participant-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(8, 23, 43, .08);
+    }
+
+    .card-number {
+      color: var(--blue);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .participant-card h3 {
+      color: var(--navy);
+      font-size: 23px;
+      margin-bottom: 12px;
+    }
+
+    .participant-card p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* Connection */
+
+    .connection {
+      background: var(--white);
+    }
+
+    .connection-box {
+      background: var(--light);
+      border-radius: 18px;
+      padding: 40px;
+    }
+
+    .connection-box p {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 850px;
+    }
+
+    .connection-points {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .connection-point {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 22px;
+      border-top: 3px solid var(--cyan);
+    }
+
+    .connection-point h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .connection-point p {
+      font-size: 15px;
+    }
+
+    /* Access */
+
+    .access {
+      background: var(--light);
+    }
+
+    .access-content {
+      max-width: 850px;
+    }
+
+    .access-content p {
+      color: var(--muted);
+      font-size: 17px;
+      margin-bottom: 16px;
+    }
+
+    /* Current stage */
+
+    .stage {
+      background: linear-gradient(120deg, #08172b, #102c4b);
+      color: var(--white);
+    }
+
+    .stage h2 {
+      color: var(--white);
+    }
+
+    .stage p {
+      color: #c7d7e9;
+      font-size: 17px;
+      max-width: 850px;
+    }
+
+    .stage-label {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 8px 18px;
+      border: 1px solid var(--cyan);
+      border-radius: 30px;
+      color: var(--cyan);
+      font-size: 14px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #050f1e;
+      color: #aebed0;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    footer strong {
+      color: var(--white);
+      font-family: 'Manrope', sans-serif;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 800px) {
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        gap: 12px 18px;
+      }
+
+      .participant-grid,
+      .connection-points {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .connection-box {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-inner">
+
+      <a href="index.html" class="brand">RIN<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="index.html">হোম</a>
+        <a href="about.html">RIN সম্পর্কে</a>
+        <a href="approach.html">আমাদের কার্যপদ্ধতি</a>
+        <a href="ecosystem.html" class="active">আমাদের সংযোগব্যবস্থা</a>
+        <a href="index.html#initiatives">উদ্যোগ</a>
+        <a href="index.html#involve">যুক্ত হোন</a>
+        <a href="index.html#contact">যোগাযোগ</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+
+      <div class="eyebrow">Our Ecosystem</div>
+
+      <h1>
+        একক প্রচেষ্টা নয়,<br>
+        <span>সম্মিলিত সম্ভাবনার একটি পরিবেশ।</span>
+      </h1>
+
+      <p>
+        তরুণদের চিন্তা, বিশেষজ্ঞদের অভিজ্ঞতা,
+        শিক্ষাপ্রতিষ্ঠানের সক্ষমতা এবং সহযোগী
+        প্রতিষ্ঠানগুলোর অংশগ্রহণকে যুক্ত করে
+        একটি কার্যকর গবেষণা ও উদ্ভাবন পরিবেশ গড়ে তোলার লক্ষ্য।
+      </p>
+
+    </div>
+  </header>
+
+  <!-- Introduction -->
+  <section class="intro">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">The Big Picture</div>
+        <h2>একটি সংযুক্ত পরিবেশ কেন প্রয়োজন?</h2>
+      </div>
+
+      <div class="intro-content">
+        <p>
+          একটি সম্ভাবনাময় ধারণাকে এগিয়ে নিতে অনেক সময়
+          একাধিক ব্যক্তি, প্রতিষ্ঠান ও সম্পদের প্রয়োজন হয়।
+          একজন শিক্ষার্থীর কাছে থাকতে পারে নতুন একটি চিন্তা,
+          একজন বিশেষজ্ঞের কাছে থাকতে পারে প্রয়োজনীয় অভিজ্ঞতা,
+          আর একটি প্রতিষ্ঠানের কাছে থাকতে পারে গবেষণার
+          পরিবেশ বা প্রযুক্তিগত সক্ষমতা।
+        </p>
+
+        <p>
+          RIN এমন একটি সংযোগব্যবস্থা গড়ে তুলতে চায়,
+          যেখানে এসব সক্ষমতা একে অপরের সঙ্গে যুক্ত হয়ে
+          গবেষণা, শেখা ও উদ্ভাবনের নতুন সুযোগ তৈরি করতে পারে।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Participants -->
+  <section class="participants">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">The Participants</div>
+        <h2>এই সংযোগব্যবস্থায় কারা যুক্ত হতে পারেন?</h2>
+        <p>
+          RIN-এর পরিকল্পিত ecosystem বিভিন্ন
+          অংশীজনের সম্মিলিত অংশগ্রহণের ওপর নির্ভরশীল।
+        </p>
+      </div>
+
+      <div class="participant-grid">
+
+        <div class="participant-card">
+          <div class="card-number">01 / YOUNG MINDS</div>
+          <h3>শিক্ষার্থী ও তরুণ উদ্ভাবক</h3>
+          <p>
+            নতুন ধারণা, প্রশ্ন, সমস্যা সমাধানের চিন্তা
+            এবং গবেষণার আগ্রহ নিয়ে এগিয়ে আসা তরুণরা
+            এই পরিবেশের অন্যতম গুরুত্বপূর্ণ অংশ।
+          </p>
+        </div>
+
+        <div class="participant-card">
+          <div class="card-number">02 / KNOWLEDGE PARTNERS</div>
+          <h3>মেন্টর ও বিশেষজ্ঞ</h3>
+          <p>
+            নিজ নিজ ক্ষেত্রে অভিজ্ঞ ব্যক্তিরা
+            দিকনির্দেশনা, পর্যালোচনা এবং জ্ঞান
+            বিনিময়ের মাধ্যমে তরুণদের সহযোগিতা করতে পারেন।
+          </p>
+        </div>
+
+        <div class="participant-card">
+          <div class="card-number">03 / INSTITUTIONS</div>
+          <h3>শিক্ষাপ্রতিষ্ঠান ও গবেষণাগার</h3>
+          <p>
+            শিক্ষাপ্রতিষ্ঠান, বিশ্ববিদ্যালয় ও গবেষণাগার
+            জ্ঞানচর্চা, পরীক্ষা-নিরীক্ষা এবং
+            গবেষণার সম্ভাব্য পরিবেশ তৈরি করতে পারে।
+          </p>
+        </div>
+
+        <div class="participant-card">
+          <div class="card-number">04 / COLLABORATORS</div>
+          <h3>সহযোগী প্রতিষ্ঠান ও অংশীজন</h3>
+          <p>
+            বিভিন্ন সংস্থা, প্রতিষ্ঠান ও আগ্রহী অংশীজন
+            প্রযুক্তি, অভিজ্ঞতা, নেটওয়ার্ক কিংবা
+            অন্যান্য প্রয়োজনীয় সহায়তার মাধ্যমে যুক্ত হতে পারেন।
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Connection -->
+  <section class="connection">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">How Connections Work</div>
+        <h2>সংযোগ থেকে সহযোগিতা</h2>
+      </div>
+
+      <div class="connection-box">
+
+        <p>
+          শুধু মানুষ বা প্রতিষ্ঠানকে এক জায়গায় নিয়ে আসাই
+          একটি ecosystem-এর উদ্দেশ্য নয়। গুরুত্বপূর্ণ হলো
+          তাদের মধ্যে কার্যকর সহযোগিতা তৈরি করা।
+          RIN এই সহযোগিতাকে কয়েকটি গুরুত্বপূর্ণ ক্ষেত্রে
+          এগিয়ে নিতে চায়।
+        </p>
+
+        <div class="connection-points">
+
+          <div class="connection-point">
+            <h3>জ্ঞান বিনিময়</h3>
+            <p>
+              অভিজ্ঞতা, গবেষণা ও শেখার উপকরণ
+              একে অপরের সঙ্গে ভাগ করে নেওয়া।
+            </p>
+          </div>
+
+          <div class="connection-point">
+            <h3>দিকনির্দেশনা</h3>
+            <p>
+              তরুণদের প্রয়োজন অনুযায়ী
+              উপযুক্ত মেন্টর ও বিশেষজ্ঞের সঙ্গে সংযোগ।
+            </p>
+          </div>
+
+          <div class="connection-point">
+            <h3>সম্পদের ব্যবহার</h3>
+            <p>
+              সম্ভাব্য গবেষণা পরিবেশ, প্রযুক্তি
+              ও প্রাতিষ্ঠানিক সক্ষমতার সঙ্গে সংযোগ তৈরি।
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access -->
+  <section class="access">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Inclusive Opportunities</div>
+        <h2>সুযোগ যেন সীমাবদ্ধ না থাকে</h2>
+      </div>
+
+      <div class="access-content">
+        <p>
+          গবেষণা ও উদ্ভাবনের সুযোগ অনেক সময়
+          ভৌগোলিক অবস্থান, আর্থিক সীমাবদ্ধতা,
+          প্রয়োজনীয় পরিবেশের অভাব কিংবা
+          দিকনির্দেশনার স্বল্পতার কারণে সবার কাছে
+          সমানভাবে পৌঁছায় না।
+        </p>
+
+        <p>
+          RIN এমন একটি সংযোগব্যবস্থা গড়ে তুলতে চায়,
+          যেখানে দেশের বিভিন্ন অঞ্চলের তরুণদের
+          সম্ভাবনাকে গুরুত্ব দেওয়া হবে এবং
+          প্রাতিষ্ঠানিক ও ব্যক্তিগত সহযোগিতার মাধ্যমে
+          সুযোগের পরিসর বাড়ানোর চেষ্টা করা হবে।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Current Stage -->
+  <section class="stage">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Building the Ecosystem</div>
+        <h2>একটি দীর্ঘমেয়াদি লক্ষ্য</h2>
+      </div>
+
+      <p>
+        RIN-এর সংযোগব্যবস্থা বর্তমানে পরিকল্পনা ও
+        কাঠামো তৈরির পর্যায়ে রয়েছে। প্রয়োজনীয়
+        অংশীজন, প্রাতিষ্ঠানিক সহযোগিতা এবং
+        কার্যকর সংযোগ গড়ে তোলার বিষয়গুলো
+        ধাপে ধাপে উন্নয়নের লক্ষ্য নিয়ে কাজ করা হচ্ছে।
+        একটি টেকসই ecosystem গড়ে তোলা সময়,
+        আস্থা এবং সম্মিলিত প্রচেষ্টা দাবি করে।
+      </p>
+
+      <div class="stage-label">
+        পরিকল্পনা ও কাঠামো উন্নয়নাধীন
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <strong>RIN — Research & Innovation Network</strong>
+      <p>তরুণ চিন্তার শক্তিতে, নতুন সম্ভাবনার পথে।</p>
+      <p>© <span id="year"></span> RIN. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
