@@ -1,0 +1,1043 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="RIN — A youth-led research and innovation organization building opportunities for young minds.">
+  <title>RIN | Research & Innovation Network</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #08172b;
+      --navy-light: #102744;
+      --blue: #2878e5;
+      --cyan: #63d5e8;
+      --ink: #14243a;
+      --muted: #68778b;
+      --light: #f5f8fc;
+      --white: #ffffff;
+      --border: #e6ecf3;
+      --radius: 18px;
+      --max: 1160px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 48px));
+      margin: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+      letter-spacing: -1.5px;
+      max-width: 700px;
+      margin-bottom: 20px;
+    }
+
+    .section-description {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 16px;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      height: 78px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-family: 'Manrope', sans-serif;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--navy);
+    }
+
+    .brand-sub {
+      font-size: 9px;
+      letter-spacing: 1.4px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: #526176;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-cta {
+      padding: 11px 19px;
+      background: var(--navy);
+      color: white !important;
+      border-radius: 7px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      font-size: 27px;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      background:
+        radial-gradient(circle at 80% 25%, rgba(40,120,229,.24), transparent 30%),
+        radial-gradient(circle at 10% 90%, rgba(99,213,232,.12), transparent 30%),
+        var(--navy);
+      color: white;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .12;
+      background-image: radial-gradient(#8bb8e9 1px, transparent 1px);
+      background-size: 30px 30px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+      padding: 90px 0;
+    }
+
+    .hero-copy {
+      max-width: 790px;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #a9d8f4;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    .hero-label::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--cyan);
+    }
+
+    .hero h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(43px, 7vw, 76px);
+      line-height: 1.12;
+      letter-spacing: -3px;
+      font-weight: 800;
+      margin-bottom: 27px;
+    }
+
+    .hero h1 span {
+      color: var(--cyan);
+    }
+
+    .hero-description {
+      color: #bdcadd;
+      font-size: 17px;
+      line-height: 1.9;
+      max-width: 620px;
+      margin-bottom: 36px;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 7px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: var(--cyan);
+      color: var(--navy);
+    }
+
+    .btn-primary:hover {
+      background: white;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid #50647f;
+      color: white;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    /* ABOUT / CHALLENGE */
+
+    .challenge {
+      background: var(--light);
+    }
+
+    .challenge-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 75px;
+      align-items: center;
+    }
+
+    .challenge-note {
+      padding: 35px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--blue);
+    }
+
+    .challenge-note p {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      line-height: 1.65;
+      font-weight: 600;
+    }
+
+    .challenge-note span {
+      display: block;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* PURPOSE */
+
+    .purpose {
+      text-align: center;
+    }
+
+    .purpose .section-title,
+    .purpose .section-description {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .purpose-content {
+      max-width: 850px;
+      margin: 42px auto 0;
+      padding: 42px;
+      background: var(--navy);
+      border-radius: var(--radius);
+      color: white;
+    }
+
+    .purpose-content p {
+      color: #c2d0e0;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    /* ECOSYSTEM */
+
+    .ecosystem {
+      background: var(--light);
+    }
+
+    .ecosystem-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+
+    .eco-card {
+      background: white;
+      padding: 28px 23px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: .25s;
+    }
+
+    .eco-card:hover {
+      transform: translateY(-5px);
+      border-color: #b8d2f5;
+      box-shadow: 0 12px 30px rgba(20,50,90,.06);
+    }
+
+    .eco-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      background: #eaf3ff;
+      border-radius: 12px;
+      color: var(--blue);
+      font-size: 22px;
+      margin-bottom: 22px;
+    }
+
+    .eco-card h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 17px;
+      margin-bottom: 9px;
+    }
+
+    .eco-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* APPROACH */
+
+    .approach-list {
+      margin-top: 42px;
+      max-width: 820px;
+    }
+
+    .approach-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 23px;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .approach-number {
+      min-width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #eaf3ff;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .approach-item h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .approach-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* INITIATIVES */
+
+    .initiatives {
+      background: var(--light);
+    }
+
+    .initiative-card {
+      margin-top: 35px;
+      padding: 30px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .initiative-status {
+      display: inline-block;
+      padding: 5px 11px;
+      background: #fff4dc;
+      color: #93631c;
+      font-size: 11px;
+      font-weight: 700;
+      border-radius: 30px;
+      margin-bottom: 14px;
+    }
+
+    .initiative-card h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .initiative-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* GET INVOLVED */
+
+    .involved {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .involved .eyebrow {
+      color: var(--cyan);
+    }
+
+    .involved .section-title {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .involved .section-description {
+      margin: auto;
+      color: #bdcadd;
+    }
+
+    .involved .btn {
+      margin-top: 30px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact .section-title {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact .section-description {
+      margin: auto;
+    }
+
+    .contact-link {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 13px 23px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #061222;
+      color: white;
+      padding: 38px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 23px;
+      letter-spacing: 2px;
+    }
+
+    .footer-description {
+      color: #92a4ba;
+      font-size: 11px;
+      margin-top: 4px;
+    }
+
+    .footer-copy {
+      color: #92a4ba;
+      font-size: 12px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 15px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .ecosystem-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .challenge-grid {
+        gap: 35px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(100% - 36px, var(--max));
+      }
+
+      .navbar {
+        height: 70px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 69px;
+        left: 0;
+        width: 100%;
+        padding: 20px 25px 25px;
+        background: white;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links li a {
+        display: block;
+        padding: 12px 0;
+        font-size: 14px;
+      }
+
+      .nav-cta {
+        text-align: center;
+        margin-top: 8px;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .hero-content {
+        min-height: 560px;
+        padding: 75px 0;
+      }
+
+      .hero h1 {
+        letter-spacing: -1.8px;
+      }
+
+      .hero-description {
+        font-size: 15px;
+      }
+
+      .challenge-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .challenge-note {
+        padding: 25px;
+      }
+
+      .ecosystem-grid {
+        gap: 12px;
+      }
+
+      .eco-card {
+        padding: 21px 16px;
+      }
+
+      .purpose-content {
+        padding: 28px 22px;
+      }
+
+      .initiative-card {
+        padding: 23px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .ecosystem-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-inner">
+
+      <a href="#home" class="brand">
+        <span class="brand-name">RIN</span>
+        <span class="brand-sub">RESEARCH & INNOVATION NETWORK</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About RIN</a></li>
+        <li><a href="#approach">Our Approach</a></li>
+        <li><a href="#ecosystem">Our Ecosystem</a></li>
+        <li><a href="#initiatives">Initiatives</a></li>
+        <li><a href="#involved" class="nav-cta">Get Involved</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HOME / HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-copy">
+
+          <div class="hero-label">
+            A Youth-led Research & Innovation Organization
+          </div>
+
+          <h1>
+            Empowering Young Minds.
+            <span>Advancing Innovation.</span>
+          </h1>
+
+          <p class="hero-description">
+            RIN is a youth-led research and innovation organization
+            dedicated to creating opportunities for young minds to
+            explore ideas, engage with research and contribute to
+            meaningful innovation.
+          </p>
+
+          <div class="button-group">
+            <a href="#about" class="btn btn-primary">
+              Discover RIN &nbsp; →
+            </a>
+
+            <a href="#approach" class="btn btn-outline">
+              Explore Our Approach
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT / THE CHALLENGE -->
+    <section class="section challenge" id="about">
+      <div class="container challenge-grid">
+
+        <div>
+          <div class="eyebrow">01 — The Challenge</div>
+
+          <h2 class="section-title">
+            Potential is everywhere.
+            Opportunities are not.
+          </h2>
+
+          <p class="section-description">
+            Across communities, young people have curiosity,
+            creativity and ideas worth exploring. Yet access to
+            research guidance, resources and meaningful opportunities
+            remains limited for many.
+          </p>
+        </div>
+
+        <div class="challenge-note">
+          <p>
+            Every meaningful innovation begins with a question.
+            Every young mind deserves the opportunity to explore it.
+          </p>
+
+          <span>— The belief behind RIN</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PURPOSE -->
+    <section class="section purpose">
+      <div class="container">
+
+        <div class="eyebrow">02 — Our Purpose</div>
+
+        <h2 class="section-title">
+          Turning curiosity into meaningful possibilities.
+        </h2>
+
+        <p class="section-description">
+          We envision an environment where young people can
+          explore ideas, access guidance, develop research
+          capabilities and pursue innovation through collaboration.
+        </p>
+
+        <div class="purpose-content">
+          <p>
+            RIN aims to connect young minds with mentors,
+            educational institutions, knowledge and opportunities
+            — building pathways from curiosity to research,
+            and from research to innovation.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ECOSYSTEM -->
+    <section class="section ecosystem" id="ecosystem">
+      <div class="container">
+
+        <div class="eyebrow">03 — Our Ecosystem</div>
+
+        <h2 class="section-title">
+          An ecosystem built around collaboration.
+        </h2>
+
+        <p class="section-description">
+          Meaningful research and innovation grow through
+          shared knowledge, guidance, resources and cooperation.
+        </p>
+
+        <div class="ecosystem-grid">
+
+          <div class="eco-card">
+            <div class="eco-icon">✦</div>
+            <h3>Young Minds</h3>
+            <p>
+              Curious students and emerging thinkers bringing
+              ideas, questions and creativity.
+            </p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-icon">◎</div>
+            <h3>Mentors & Experts</h3>
+            <p>
+              Experienced individuals offering knowledge,
+              guidance and research support.
+            </p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-icon">⌂</div>
+            <h3>Institutions</h3>
+            <p>
+              Educational and research institutions contributing
+              facilities, resources and collaboration.
+            </p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-icon">↗</div>
+            <h3>Innovation</h3>
+            <p>
+              Exploring ideas and developing solutions
+              that can create meaningful impact.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- APPROACH -->
+    <section class="section" id="approach">
+      <div class="container">
+
+        <div class="eyebrow">04 — Our Approach</div>
+
+        <h2 class="section-title">
+          From ideas to innovation.
+        </h2>
+
+        <p class="section-description">
+          Our proposed approach focuses on helping young minds
+          move through a collaborative process of exploration,
+          learning and development.
+        </p>
+
+        <div class="approach-list">
+
+          <div class="approach-item">
+            <div class="approach-number">01</div>
+            <div>
+              <h3>Discover Ideas</h3>
+              <p>
+                Encourage young people to identify questions,
+                explore curiosity and share their ideas.
+              </p>
+            </div>
+          </div>
+
+          <div class="approach-item">
+            <div class="approach-number">02</div>
+            <div>
+              <h3>Connect with Mentors</h3>
+              <p>
+                Build connections with knowledgeable individuals
+                who can offer guidance and direction.
+              </p>
+            </div>
+          </div>
+
+          <div class="approach-item">
+            <div class="approach-number">03</div>
+            <div>
+              <h3>Explore & Develop Research</h3>
+              <p>
+                Support learning, investigation and the
+                development of promising ideas.
+              </p>
+            </div>
+          </div>
+
+          <div class="approach-item">
+            <div class="approach-number">04</div>
+            <div>
+              <h3>Support Innovation</h3>
+              <p>
+                Explore opportunities to develop practical
+                solutions through collaboration.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- INITIATIVES -->
+    <section class="section initiatives" id="initiatives">
+      <div class="container">
+
+        <div class="eyebrow">05 — Our Initiatives</div>
+
+        <h2 class="section-title">
+          Creating opportunities for change.
+        </h2>
+
+        <p class="section-description">
+          RIN's initiatives will focus on expanding access to
+          research, encouraging creativity and supporting
+          young innovators.
+        </p>
+
+        <div class="initiative-card">
+          <span class="initiative-status">Under Development</span>
+
+          <h3>Building the RIN Ecosystem</h3>
+
+          <p>
+            Developing the organizational framework,
+            collaborative network and infrastructure needed
+            to support future research and innovation initiatives.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- GET INVOLVED -->
+    <section class="section involved" id="involved">
+      <div class="container">
+
+        <div class="eyebrow">06 — Get Involved</div>
+
+        <h2 class="section-title">
+          Be part of the journey.
+        </h2>
+
+        <p class="section-description">
+          Building a research and innovation ecosystem requires
+          collaboration. Students, mentors, researchers and
+          institutions can all play a meaningful role.
+        </p>
+
+        <a href="#contact" class="btn btn-primary">
+          Connect with RIN &nbsp; →
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+
+        <div class="eyebrow">Contact</div>
+
+        <h2 class="section-title">
+          Let's build possibilities together.
+        </h2>
+
+        <p class="section-description">
+          For inquiries, ideas or potential collaborations,
+          connect with RIN through its official communication channels.
+        </p>
+
+        <a href="#home" class="contact-link">
+          Back to top ↑
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+
+      <div>
+        <div class="footer-brand">RIN</div>
+        <p class="footer-description">
+          RESEARCH & INNOVATION NETWORK
+        </p>
+      </div>
+
+      <p class="footer-copy">
+        © <span id="year"></span> RIN. All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+      menuToggle.textContent = isOpen ? '×' : '☰';
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
