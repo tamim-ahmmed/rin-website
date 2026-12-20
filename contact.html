@@ -1,0 +1,627 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="Research & Innovation Network (RIN)-এর সঙ্গে যোগাযোগ করুন।">
+
+  <title>যোগাযোগ | RIN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #08172b;
+      --blue: #2878e5;
+      --cyan: #63d5e8;
+      --light: #f5f8fc;
+      --text: #263449;
+      --muted: #68778b;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      color: var(--text);
+      line-height: 1.8;
+      background: white;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      background: rgba(8, 23, 43, .98);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span,
+    footer span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 15px;
+      color: #e4ebf5;
+      transition: .3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: linear-gradient(120deg, #08172b, #12375d);
+      color: white;
+      text-align: center;
+      padding: 105px 0 110px;
+    }
+
+    .eyebrow {
+      font-family: 'Manrope', sans-serif;
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 6vw, 60px);
+      line-height: 1.35;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span { color: var(--cyan); }
+
+    .hero p {
+      max-width: 720px;
+      margin: auto;
+      color: #d5e1ef;
+      font-size: 19px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section { padding: 85px 0; }
+
+    .light-section { background: var(--light); }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      font-size: 35px;
+      color: var(--navy);
+      line-height: 1.4;
+    }
+
+    .section-title p {
+      max-width: 700px;
+      margin: 12px auto 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    /* CONTACT CARDS */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .contact-card {
+      background: white;
+      border: 1px solid #e8eef6;
+      border-radius: 14px;
+      padding: 35px 28px;
+      text-align: center;
+      transition: .3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(8,23,43,.07);
+    }
+
+    .contact-icon {
+      width: 65px;
+      height: 65px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: #eaf3ff;
+      color: var(--blue);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 28px;
+    }
+
+    .contact-card h3 {
+      color: var(--navy);
+      font-size: 23px;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 17px;
+    }
+
+    .contact-link {
+      display: inline-block;
+      color: var(--blue);
+      font-family: 'Manrope', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+      border-bottom: 1px solid transparent;
+      transition: .3s;
+    }
+
+    .contact-link:hover {
+      border-bottom-color: var(--blue);
+    }
+
+    /* PURPOSE */
+
+    .purpose {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .purpose h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin-bottom: 18px;
+    }
+
+    .purpose p {
+      color: var(--muted);
+      font-size: 19px;
+    }
+
+    /* CONTACT TOPICS */
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .topic {
+      padding: 23px;
+      background: white;
+      border: 1px solid #e8eef6;
+      border-radius: 10px;
+    }
+
+    .topic h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin-bottom: 7px;
+    }
+
+    .topic p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* CLOSING */
+
+    .closing {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .closing-content {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .closing h2 {
+      font-size: 34px;
+      margin-bottom: 15px;
+    }
+
+    .closing p {
+      color: #d5e1ef;
+      font-size: 18px;
+    }
+
+    .home-btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 11px 28px;
+      background: var(--blue);
+      color: white;
+      border-radius: 7px;
+      transition: .3s;
+    }
+
+    .home-btn:hover {
+      background: #1764ca;
+      transform: translateY(-2px);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #061221;
+      color: #c8d4e2;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: 2px;
+    }
+
+    footer p {
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 800px) {
+      .menu-btn { display: block; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 22px;
+        gap: 15px;
+      }
+
+      .nav-links.active { display: flex; }
+
+      .contact-grid,
+      .topics {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding: 80px 0; }
+
+      section { padding: 65px 0; }
+
+      .section-title h2 { font-size: 29px; }
+
+      .contact-card { padding: 30px 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">RIN<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="মেনু খুলুন"
+        aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">হোম</a></li>
+        <li><a href="about.html">RIN সম্পর্কে</a></li>
+        <li><a href="approach.html">আমাদের কার্যপদ্ধতি</a></li>
+        <li><a href="ecosystem.html">আমাদের সংযোগব্যবস্থা</a></li>
+        <li><a href="initiatives.html">উদ্যোগ</a></li>
+        <li><a href="get-involved.html">যুক্ত হোন</a></li>
+        <li><a href="contact.html" class="active">যোগাযোগ</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+
+      <div class="eyebrow">CONTACT RIN</div>
+
+      <h1>
+        চলুন, <span>কথা বলি</span>
+      </h1>
+
+      <p>
+        আপনার কোনো প্রশ্ন, পরামর্শ, সহযোগিতার
+        প্রস্তাব কিংবা নতুন কোনো ধারণা থাকলে
+        আমাদের সঙ্গে যোগাযোগ করুন।
+        আমরা আপনার কথা শুনতে আগ্রহী।
+      </p>
+
+    </div>
+  </header>
+
+  <!-- CONTACT INFORMATION -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">GET IN TOUCH</div>
+        <h2>আমাদের সঙ্গে যোগাযোগ করুন</h2>
+        <p>
+          নিচের official contact information
+          ব্যবহার করে সরাসরি আমাদের সঙ্গে
+          যোগাযোগ করতে পারবেন।
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- EMAIL -->
+        <div class="contact-card">
+
+          <div class="contact-icon">✉</div>
+
+          <h3>ইমেইল</h3>
+
+          <p>
+            আপনার প্রশ্ন, প্রস্তাব কিংবা
+            বিস্তারিত আলোচনা ইমেইলে পাঠান।
+          </p>
+
+          <a
+            class="contact-link"
+            href="mailto:team.rin.official@gmail.com">
+            team.rin.official@gmail.com
+          </a>
+
+        </div>
+
+        <!-- PHONE -->
+        <div class="contact-card">
+
+          <div class="contact-icon">☎</div>
+
+          <h3>ফোন</h3>
+
+          <p>
+            সরাসরি যোগাযোগের জন্য
+            আমাদের official phone number।
+          </p>
+
+          <a
+            class="contact-link"
+            href="tel:+8801576543155">
+            01576543155
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT PURPOSE -->
+  <section class="light-section">
+    <div class="container">
+
+      <div class="purpose">
+
+        <div class="eyebrow">WE ARE LISTENING</div>
+
+        <h2>আপনার কথা আমাদের কাছে গুরুত্বপূর্ণ</h2>
+
+        <p>
+          RIN একটি সহযোগিতামূলক গবেষণা ও
+          উদ্ভাবন নেটওয়ার্ক গড়ে তোলার
+          প্রত্যয়ে এগিয়ে যাচ্ছে। এই যাত্রায়
+          নতুন চিন্তা, গঠনমূলক পরামর্শ এবং
+          সম্ভাব্য সহযোগিতার প্রতিটি প্রস্তাবকে
+          আমরা গুরুত্বের সঙ্গে দেখতে চাই।
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT TOPICS -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+
+        <div class="eyebrow">HOW CAN WE HELP?</div>
+
+        <h2>কোন বিষয়ে যোগাযোগ করতে পারেন?</h2>
+
+        <p>
+          বিভিন্ন ধরনের আলোচনা ও সহযোগিতার
+          প্রস্তাবের জন্য আমাদের সঙ্গে যোগাযোগ
+          করতে পারেন।
+        </p>
+
+      </div>
+
+      <div class="topics">
+
+        <div class="topic">
+          <h3>গবেষণা ও উদ্ভাবন</h3>
+          <p>
+            নতুন গবেষণা ধারণা, উদ্ভাবনী প্রস্তাব
+            এবং সমস্যা সমাধানের পরিকল্পনা।
+          </p>
+        </div>
+
+        <div class="topic">
+          <h3>প্রাতিষ্ঠানিক সহযোগিতা</h3>
+          <p>
+            শিক্ষাপ্রতিষ্ঠান, সংগঠন ও অন্যান্য
+            প্রতিষ্ঠানের সঙ্গে সম্ভাব্য অংশীদারত্ব।
+          </p>
+        </div>
+
+        <div class="topic">
+          <h3>পরামর্শ ও দিকনির্দেশনা</h3>
+          <p>
+            RIN-এর কার্যক্রম, পরিকল্পনা ও
+            উন্নয়নের বিষয়ে গঠনমূলক পরামর্শ।
+          </p>
+        </div>
+
+        <div class="topic">
+          <h3>সাধারণ অনুসন্ধান</h3>
+          <p>
+            RIN সম্পর্কে যেকোনো প্রশ্ন,
+            তথ্য কিংবা অন্যান্য যোগাযোগ।
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="container">
+
+      <div class="closing-content">
+
+        <div class="eyebrow">LET'S CONNECT</div>
+
+        <h2>একটি ভালো চিন্তা থেকেই শুরু হতে পারে নতুন কিছু</h2>
+
+        <p>
+          আপনার চিন্তা, অভিজ্ঞতা ও সহযোগিতা
+          আমাদের এই যাত্রাকে আরও সমৃদ্ধ করতে পারে।
+          যোগাযোগের মাধ্যমে শুরু হোক নতুন সংযোগ।
+        </p>
+
+        <a
+          href="mailto:team.rin.official@gmail.com?subject=Contact%20with%20RIN"
+          class="home-btn">
+          ইমেইল পাঠান
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-logo">RIN<span>.</span></div>
+
+      <p>Research & Innovation Network</p>
+
+      <p>তরুণ চিন্তা, সম্মিলিত প্রচেষ্টা, নতুন সম্ভাবনা।</p>
+
+      <p>
+        © <span id="year"></span> RIN. সর্বস্বত্ব সংরক্ষিত।
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuBtn.setAttribute("aria-expanded", isOpen);
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
