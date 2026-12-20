@@ -1,0 +1,654 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="RIN-এর গবেষণা ও উদ্ভাবনমূলক উদ্যোগসমূহ।">
+  <title>উদ্যোগ | RIN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #08172b;
+      --blue: #2878e5;
+      --cyan: #63d5e8;
+      --light: #f5f8fc;
+      --text: #263449;
+      --muted: #68778b;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      color: var(--text);
+      line-height: 1.8;
+      background: var(--white);
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      background: rgba(8, 23, 43, 0.98);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span { color: var(--cyan); }
+
+    .nav-links {
+      display: flex;
+      gap: 23px;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 15px;
+      color: #e4ebf5;
+      transition: .3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: linear-gradient(120deg, #08172b, #12375d);
+      color: white;
+      text-align: center;
+      padding: 105px 0 110px;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 58px);
+      line-height: 1.35;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span { color: var(--cyan); }
+
+    .hero p {
+      max-width: 750px;
+      margin: auto;
+      color: #d5e1ef;
+      font-size: 19px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section { padding: 85px 0; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-title h2 {
+      font-size: 35px;
+      color: var(--navy);
+      line-height: 1.4;
+    }
+
+    .section-title p {
+      max-width: 720px;
+      margin: 12px auto 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .light-section { background: var(--light); }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: var(--muted);
+      font-size: 19px;
+    }
+
+    /* MAIN INITIATIVE */
+
+    .main-initiative {
+      max-width: 900px;
+      margin: auto;
+      padding: 45px;
+      background: var(--navy);
+      color: white;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(8,23,43,.08);
+    }
+
+    .main-initiative .tag {
+      display: inline-block;
+      padding: 5px 16px;
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      border-radius: 30px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .main-initiative h3 {
+      font-size: 29px;
+      margin-bottom: 15px;
+    }
+
+    .main-initiative p {
+      color: #d5e1ef;
+      font-size: 18px;
+    }
+
+    /* FOCUS AREAS */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .item-card {
+      background: white;
+      border: 1px solid #e8eef6;
+      padding: 30px;
+      border-radius: 13px;
+      transition: .3s;
+    }
+
+    .item-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(8,23,43,.07);
+    }
+
+    .number {
+      font-family: 'Manrope', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .item-card h3 {
+      font-size: 22px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .item-card p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* DEVELOPMENT ROADMAP */
+
+    .roadmap {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .roadmap-item {
+      display: flex;
+      gap: 22px;
+      padding: 24px;
+      margin-bottom: 22px;
+      background: white;
+      border-left: 4px solid var(--blue);
+      border-radius: 9px;
+    }
+
+    .roadmap-item .step {
+      font-family: 'Manrope', sans-serif;
+      color: var(--blue);
+      font-size: 25px;
+      font-weight: 800;
+    }
+
+    .roadmap-item h3 {
+      color: var(--navy);
+      font-size: 21px;
+    }
+
+    .roadmap-item p { color: var(--muted); }
+
+    /* CLOSING */
+
+    .closing {
+      text-align: center;
+      background: var(--light);
+    }
+
+    .closing-content {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .closing-content h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .closing-content p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .home-btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 11px 28px;
+      background: var(--blue);
+      color: white;
+      border-radius: 7px;
+      transition: .3s;
+    }
+
+    .home-btn:hover {
+      background: #1764ca;
+      transform: translateY(-2px);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #061221;
+      color: #c8d4e2;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    footer .footer-logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: 2px;
+    }
+
+    footer .footer-logo span { color: var(--cyan); }
+
+    footer p {
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 800px) {
+      .menu-btn { display: block; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 22px;
+        gap: 15px;
+      }
+
+      .nav-links.active { display: flex; }
+
+      .grid { grid-template-columns: 1fr; }
+
+      .hero { padding: 80px 0; }
+
+      section { padding: 65px 0; }
+
+      .section-title h2 { font-size: 29px; }
+
+      .main-initiative { padding: 30px 22px; }
+
+      .main-initiative h3 { font-size: 24px; }
+
+      .roadmap-item { gap: 14px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">RIN<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="মেনু খুলুন"
+        aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">হোম</a></li>
+        <li><a href="about.html">RIN সম্পর্কে</a></li>
+        <li><a href="approach.html">আমাদের কার্যপদ্ধতি</a></li>
+        <li><a href="ecosystem.html">আমাদের সংযোগব্যবস্থা</a></li>
+        <li><a href="initiatives.html" class="active">উদ্যোগ</a></li>
+        <li><a href="index.html#involve">যুক্ত হোন</a></li>
+        <li><a href="index.html#contact">যোগাযোগ</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="eyebrow">OUR INITIATIVES</div>
+
+      <h1>
+        চিন্তা থেকে উদ্যোগ,<br>
+        <span>সম্ভাবনা থেকে পরিবর্তন</span>
+      </h1>
+
+      <p>
+        তরুণদের সৃজনশীল চিন্তা, গবেষণার আগ্রহ
+        এবং উদ্ভাবনী সম্ভাবনাকে একসঙ্গে এগিয়ে
+        নেওয়ার লক্ষ্যে RIN-এর উদ্যোগসমূহ।
+      </p>
+    </div>
+  </header>
+
+  <!-- INTRODUCTION -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">OUR VISION IN ACTION</div>
+        <h2>আমাদের উদ্যোগ সম্পর্কে</h2>
+      </div>
+
+      <div class="intro">
+        <p>
+          RIN বিশ্বাস করে, একটি ভালো ধারণা শুধু
+          চিন্তার মধ্যেই সীমাবদ্ধ থাকা উচিত নয়।
+          সঠিক দিকনির্দেশনা, সহযোগিতা এবং
+          গবেষণার সুযোগ পেলে সেই ধারণাই
+          নতুন সম্ভাবনার পথ তৈরি করতে পারে।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAIN INITIATIVE -->
+  <section class="light-section">
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">FLAGSHIP INITIATIVE</div>
+        <h2>আমাদের প্রধান উদ্যোগ</h2>
+      </div>
+
+      <div class="main-initiative">
+
+        <span class="tag">প্রস্তুতিমূলক পর্যায়ে</span>
+
+        <h3>
+          গবেষণা ও উদ্ভাবন নেটওয়ার্ক গড়ে তোলা
+        </h3>
+
+        <p>
+          তরুণ শিক্ষার্থী, গবেষক, পরামর্শক,
+          শিক্ষাপ্রতিষ্ঠান এবং গবেষণার সুযোগগুলোকে
+          একটি সহযোগিতামূলক নেটওয়ার্কে যুক্ত করা
+          RIN-এর প্রধান উদ্যোগ।
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOCUS AREAS -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">AREAS OF FOCUS</div>
+        <h2>যেসব ক্ষেত্রে আমরা কাজ করতে চাই</h2>
+        <p>
+          তরুণদের গবেষণা ও উদ্ভাবনের পথকে
+          আরও সহজ এবং কার্যকর করার জন্য
+          আমাদের পরিকল্পিত কয়েকটি ক্ষেত্র।
+        </p>
+      </div>
+
+      <div class="grid">
+
+        <div class="item-card">
+          <div class="number">01</div>
+          <h3>তরুণদের ধারণা ও চিন্তা</h3>
+          <p>
+            শিক্ষার্থীদের নতুন ধারণা, সৃজনশীল চিন্তা
+            এবং বাস্তব সমস্যা সমাধানের প্রস্তাবগুলোকে
+            সামনে নিয়ে আসা।
+          </p>
+        </div>
+
+        <div class="item-card">
+          <div class="number">02</div>
+          <h3>পরামর্শ ও দিকনির্দেশনা</h3>
+          <p>
+            সম্ভাবনাময় ধারণাগুলোকে আরও উন্নত করতে
+            অভিজ্ঞ ব্যক্তি, গবেষক ও বিশেষজ্ঞদের
+            সঙ্গে সংযোগ তৈরির চেষ্টা।
+          </p>
+        </div>
+
+        <div class="item-card">
+          <div class="number">03</div>
+          <h3>গবেষণার সুযোগ সৃষ্টি</h3>
+          <p>
+            শিক্ষাপ্রতিষ্ঠান, গবেষণাগার ও অন্যান্য
+            প্রয়োজনীয় সুযোগের সঙ্গে তরুণদের
+            সংযুক্ত করার পরিকল্পনা।
+          </p>
+        </div>
+
+        <div class="item-card">
+          <div class="number">04</div>
+          <h3>সহযোগিতামূলক উদ্ভাবন</h3>
+          <p>
+            একক প্রচেষ্টার পরিবর্তে দলগত কাজ,
+            জ্ঞান বিনিময় এবং সম্মিলিত উদ্যোগের
+            মাধ্যমে নতুন সমাধান খোঁজা।
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="light-section">
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">OUR DEVELOPMENT PATH</div>
+        <h2>এগিয়ে যাওয়ার পরিকল্পিত পথ</h2>
+        <p>
+          একটি কার্যকর নেটওয়ার্ক গড়ে তুলতে
+          আমরা ধাপে ধাপে এগিয়ে যেতে চাই।
+        </p>
+      </div>
+
+      <div class="roadmap">
+
+        <div class="roadmap-item">
+          <div class="step">01</div>
+          <div>
+            <h3>ভিত্তি ও কাঠামো তৈরি</h3>
+            <p>
+              RIN-এর সাংগঠনিক কাঠামো,
+              নীতিমালা এবং প্রয়োজনীয় ডিজিটাল
+              ব্যবস্থা গড়ে তোলার প্রস্তুতি।
+            </p>
+          </div>
+        </div>
+
+        <div class="roadmap-item">
+          <div class="step">02</div>
+          <div>
+            <h3>মানুষ ও প্রতিষ্ঠানের সংযোগ</h3>
+            <p>
+              আগ্রহী শিক্ষার্থী, পরামর্শক,
+              শিক্ষাপ্রতিষ্ঠান ও সম্ভাব্য সহযোগীদের
+              সঙ্গে সম্পর্ক তৈরি করা।
+            </p>
+          </div>
+        </div>
+
+        <div class="roadmap-item">
+          <div class="step">03</div>
+          <div>
+            <h3>প্রাথমিক কার্যক্রম ও পরীক্ষামূলক উদ্যোগ</h3>
+            <p>
+              সীমিত পরিসরে পরিকল্পিত কার্যক্রম
+              পরীক্ষা করে অভিজ্ঞতা ও প্রয়োজনীয়
+              শিক্ষা অর্জন করা।
+            </p>
+          </div>
+        </div>
+
+        <div class="roadmap-item">
+          <div class="step">04</div>
+          <div>
+            <h3>ধাপে ধাপে সম্প্রসারণ</h3>
+            <p>
+              অর্জিত অভিজ্ঞতা, সক্ষমতা ও
+              সহযোগিতার ভিত্তিতে কার্যক্রম
+              আরও বিস্তৃত করার চেষ্টা।
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="container">
+
+      <div class="closing-content">
+
+        <div class="eyebrow">BUILDING TOGETHER</div>
+
+        <h2>পরিবর্তনের শুরু হোক সম্মিলিত চিন্তা থেকে</h2>
+
+        <p>
+          আমরা এমন একটি পরিবেশ গড়ে তুলতে চাই,
+          যেখানে কোনো ভালো ধারণা শুধু সুযোগের
+          অভাবে থেমে থাকবে না।
+        </p>
+
+        <a href="index.html" class="home-btn">
+          হোমপেজে ফিরে যান
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-logo">RIN<span>.</span></div>
+
+      <p>Research & Innovation Network</p>
+
+      <p>তরুণ চিন্তা, সম্মিলিত প্রচেষ্টা, নতুন সম্ভাবনা।</p>
+
+      <p>
+        © <span id="year"></span> RIN. সর্বস্বত্ব সংরক্ষিত।
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+      menuBtn.setAttribute("aria-expanded", isOpen);
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
