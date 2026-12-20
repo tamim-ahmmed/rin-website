@@ -1,0 +1,687 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="RIN-এর সঙ্গে যুক্ত হোন। গবেষণা, উদ্ভাবন ও সহযোগিতার একটি নতুন যাত্রায় অংশ নিন।">
+
+  <title>যুক্ত হোন | RIN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #08172b;
+      --blue: #2878e5;
+      --cyan: #63d5e8;
+      --light: #f5f8fc;
+      --text: #263449;
+      --muted: #68778b;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      color: var(--text);
+      line-height: 1.8;
+      background: var(--white);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      background: rgba(8, 23, 43, 0.98);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span,
+    footer span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 15px;
+      color: #e4ebf5;
+      transition: .3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: linear-gradient(120deg, #08172b, #12375d);
+      color: white;
+      text-align: center;
+      padding: 105px 0 110px;
+    }
+
+    .eyebrow {
+      font-family: 'Manrope', sans-serif;
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 6vw, 60px);
+      line-height: 1.35;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: auto;
+      color: #d5e1ef;
+      font-size: 19px;
+    }
+
+    /* SECTIONS */
+
+    section { padding: 85px 0; }
+
+    .light-section { background: var(--light); }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-title h2 {
+      font-size: 35px;
+      color: var(--navy);
+      line-height: 1.4;
+    }
+
+    .section-title p {
+      max-width: 720px;
+      margin: 12px auto 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: var(--muted);
+      font-size: 19px;
+    }
+
+    /* PARTICIPATION CARDS */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e8eef6;
+      border-radius: 13px;
+      padding: 32px;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(8,23,43,.07);
+    }
+
+    .card-number {
+      font-family: 'Manrope', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* WHY JOIN */
+
+    .benefits {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .benefit {
+      background: white;
+      border-radius: 10px;
+      padding: 23px;
+      border: 1px solid #e8eef6;
+    }
+
+    .benefit h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin-bottom: 7px;
+    }
+
+    .benefit p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* HOW TO JOIN */
+
+    .steps {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .step {
+      display: flex;
+      gap: 22px;
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      border-left: 4px solid var(--blue);
+    }
+
+    .step-number {
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    .step h3 {
+      font-size: 21px;
+      color: var(--navy);
+    }
+
+    .step p { color: var(--muted); }
+
+    /* CLOSING */
+
+    .closing {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .closing-content {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .closing h2 {
+      font-size: 34px;
+      margin-bottom: 15px;
+    }
+
+    .closing p {
+      color: #d5e1ef;
+      font-size: 18px;
+    }
+
+    .home-btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 11px 28px;
+      background: var(--blue);
+      color: white;
+      border-radius: 7px;
+      transition: .3s;
+    }
+
+    .home-btn:hover {
+      background: #1764ca;
+      transform: translateY(-2px);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #061221;
+      color: #c8d4e2;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: 2px;
+    }
+
+    footer p {
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 800px) {
+      .menu-btn { display: block; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 22px;
+        gap: 15px;
+      }
+
+      .nav-links.active { display: flex; }
+
+      .grid,
+      .benefits {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding: 80px 0; }
+
+      section { padding: 65px 0; }
+
+      .section-title h2 { font-size: 29px; }
+
+      .step { gap: 14px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">RIN<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="মেনু খুলুন"
+        aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">হোম</a></li>
+        <li><a href="about.html">RIN সম্পর্কে</a></li>
+        <li><a href="approach.html">আমাদের কার্যপদ্ধতি</a></li>
+        <li><a href="ecosystem.html">আমাদের সংযোগব্যবস্থা</a></li>
+        <li><a href="initiatives.html">উদ্যোগ</a></li>
+        <li><a href="get-involved.html" class="active">যুক্ত হোন</a></li>
+        <li><a href="index.html#contact">যোগাযোগ</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+
+      <div class="eyebrow">GET INVOLVED</div>
+
+      <h1>
+        আপনার অংশগ্রহণেই<br>
+        <span>সম্ভাবনার নতুন যাত্রা</span>
+      </h1>
+
+      <p>
+        গবেষণা ও উদ্ভাবনের এই যাত্রায়
+        আপনার চিন্তা, অভিজ্ঞতা, দক্ষতা এবং
+        সহযোগিতাকে আমরা স্বাগত জানাই।
+      </p>
+
+    </div>
+  </header>
+
+  <!-- INTRODUCTION -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">BE PART OF RIN</div>
+        <h2>কেন RIN-এর সঙ্গে যুক্ত হবেন?</h2>
+      </div>
+
+      <div class="intro">
+        <p>
+          প্রতিটি বড় পরিবর্তনের শুরু হয় ছোট একটি
+          চিন্তা থেকে। কিন্তু সেই চিন্তাকে বাস্তবে
+          রূপ দিতে প্রয়োজন সহযোগিতা, জ্ঞান,
+          সুযোগ এবং সম্মিলিত প্রচেষ্টা।
+          RIN এমন একটি পরিবেশ গড়ে তুলতে চায়,
+          যেখানে প্রত্যেকে নিজের সামর্থ্য অনুযায়ী
+          অবদান রাখতে পারেন।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PARTICIPATION -->
+  <section class="light-section">
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">WAYS TO PARTICIPATE</div>
+        <h2>আপনি যেভাবে যুক্ত হতে পারেন</h2>
+        <p>
+          আপনার আগ্রহ ও অভিজ্ঞতার ভিত্তিতে
+          RIN-এর সঙ্গে বিভিন্নভাবে যুক্ত হওয়ার
+          সুযোগ তৈরি করতে চাই আমরা।
+        </p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-number">01</div>
+          <h3>শিক্ষার্থী ও তরুণ চিন্তাবিদ</h3>
+          <p>
+            আপনার নতুন ধারণা, গবেষণার আগ্রহ,
+            সমস্যা সমাধানের চিন্তা এবং উদ্ভাবনী
+            প্রস্তাব নিয়ে আমাদের যাত্রার অংশ হতে পারেন।
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">02</div>
+          <h3>গবেষক ও বিশেষজ্ঞ</h3>
+          <p>
+            আপনার অভিজ্ঞতা, জ্ঞান ও পরামর্শের
+            মাধ্যমে তরুণদের গবেষণা এবং
+            উদ্ভাবনী প্রচেষ্টায় সহযোগিতা করতে পারেন।
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">03</div>
+          <h3>শিক্ষক ও শিক্ষাপ্রতিষ্ঠান</h3>
+          <p>
+            শিক্ষার্থীদের গবেষণার আগ্রহ তৈরি,
+            দিকনির্দেশনা এবং প্রয়োজনীয়
+            সুযোগ সৃষ্টিতে অংশীদার হতে পারেন।
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">04</div>
+          <h3>সহযোগী ও শুভাকাঙ্ক্ষী</h3>
+          <p>
+            প্রতিষ্ঠান, সংগঠন কিংবা ব্যক্তি হিসেবে
+            RIN-এর লক্ষ্য বাস্তবায়নে সহযোগিতা
+            এবং অংশীদারত্বের সুযোগ তৈরি করতে পারেন।
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTRIBUTION -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">YOUR CONTRIBUTION MATTERS</div>
+        <h2>আপনার অবদান হতে পারে গুরুত্বপূর্ণ</h2>
+        <p>
+          RIN-এ অবদান রাখার জন্য সবার
+          একই ধরনের দক্ষতা বা অভিজ্ঞতা
+          থাকা প্রয়োজন নেই।
+        </p>
+      </div>
+
+      <div class="benefits">
+
+        <div class="benefit">
+          <h3>নতুন ধারণা</h3>
+          <p>
+            বাস্তব জীবনের সমস্যা নিয়ে নতুন
+            চিন্তা ও সমাধানের প্রস্তাব তুলে ধরুন।
+          </p>
+        </div>
+
+        <div class="benefit">
+          <h3>জ্ঞান ও অভিজ্ঞতা</h3>
+          <p>
+            নিজের জানা বিষয় ও অভিজ্ঞতা
+            অন্যদের সঙ্গে ভাগ করে নিন।
+          </p>
+        </div>
+
+        <div class="benefit">
+          <h3>সময় ও সহযোগিতা</h3>
+          <p>
+            সম্মিলিত কাজ এবং বিভিন্ন
+            কার্যক্রমে অংশগ্রহণ করুন।
+          </p>
+        </div>
+
+        <div class="benefit">
+          <h3>প্রাতিষ্ঠানিক অংশীদারত্ব</h3>
+          <p>
+            গবেষণা, শিক্ষা ও উদ্ভাবনের
+            সুযোগ তৈরিতে সহযোগিতা করুন।
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW TO CONNECT -->
+  <section class="light-section">
+    <div class="container">
+
+      <div class="section-title">
+        <div class="eyebrow">YOUR JOURNEY WITH RIN</div>
+        <h2>যুক্ত হওয়ার পরিকল্পিত ধাপ</h2>
+        <p>
+          একটি স্বচ্ছ ও সুসংগঠিত প্রক্রিয়ার
+          মাধ্যমে আগ্রহী ব্যক্তিদের সঙ্গে
+          সম্পর্ক গড়ে তুলতে চাই আমরা।
+        </p>
+      </div>
+
+      <div class="steps">
+
+        <div class="step">
+          <div class="step-number">01</div>
+          <div>
+            <h3>নিজের আগ্রহ চিহ্নিত করুন</h3>
+            <p>
+              আপনি কোন ক্ষেত্রে অবদান রাখতে চান,
+              সেটি সম্পর্কে একটি ধারণা তৈরি করুন।
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">02</div>
+          <div>
+            <h3>নিজের পরিচয় ও আগ্রহ জানান</h3>
+            <p>
+              আপনার পরিচয়, দক্ষতা, অভিজ্ঞতা
+              এবং আগ্রহের ক্ষেত্র তুলে ধরুন।
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">03</div>
+          <div>
+            <h3>আলোচনা ও সম্ভাবনা যাচাই</h3>
+            <p>
+              পারস্পরিক আলোচনা এবং প্রয়োজন
+              অনুযায়ী সম্ভাব্য সহযোগিতার ক্ষেত্র
+              নির্ধারণ করা হবে।
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">04</div>
+          <div>
+            <h3>সম্মিলিতভাবে এগিয়ে চলা</h3>
+            <p>
+              উপযুক্ত সুযোগ ও কার্যক্রম তৈরি হলে
+              সংশ্লিষ্ট ব্যক্তিদের সঙ্গে কাজ
+              এগিয়ে নেওয়া হবে।
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="container">
+
+      <div class="closing-content">
+
+        <div class="eyebrow">LET'S BUILD TOGETHER</div>
+
+        <h2>আপনার চিন্তাও হতে পারে পরিবর্তনের শুরু</h2>
+
+        <p>
+          আমরা এমন একটি সহযোগিতামূলক
+          পরিবেশ গড়ে তুলতে চাই, যেখানে
+          ভালো ধারণা, জ্ঞান এবং প্রচেষ্টা
+          একসঙ্গে নতুন সম্ভাবনা তৈরি করবে।
+        </p>
+
+        <a href="index.html#contact" class="home-btn">
+          আমাদের সঙ্গে যোগাযোগ করুন
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-logo">RIN<span>.</span></div>
+
+      <p>Research & Innovation Network</p>
+
+      <p>তরুণ চিন্তা, সম্মিলিত প্রচেষ্টা, নতুন সম্ভাবনা।</p>
+
+      <p>
+        © <span id="year"></span> RIN. সর্বস্বত্ব সংরক্ষিত।
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuBtn.setAttribute("aria-expanded", isOpen);
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
